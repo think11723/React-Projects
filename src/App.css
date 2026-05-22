@@ -1,0 +1,48 @@
+.recipe-card{
+    width: 200px;
+   
+    border: 1px solid black;
+    border-radius: 5px; 
+}
+
+.recipe-image{
+    width: 90%;
+    margin: 8px;
+    height: 50%;
+    border-radius: 10px;
+}
+
+.content{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+.content p,button{
+    margin: 6px;
+}
+
+.content button{
+    background-color: rgb(10, 126, 10);
+    color: white;
+    border: hidden;
+    padding: 8px;
+    border-radius: 7px;
+}
+
+.features{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    
+}
+
+.recipes-container{
+    display: flex;
+    flex-wrap:wrap;
+    justify-content: center;
+    gap: 10px;
+}
